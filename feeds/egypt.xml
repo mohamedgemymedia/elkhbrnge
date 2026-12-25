@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>أخبار مصر — الخبرنجي</title>
+    <link>https://mohamedgemymedia.github.io/elkhbrnge/sections/egypt.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/elkhbrnge/feeds/egypt.xml" rel="self" type="application/rss+xml" />
+    <description>قرارات وخدمات وتفاصيل تهم الناس في يومهم.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:56:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>«دفء وطمأنينة»: ٢٠٠ ألف بطانية وعبوة غذائية للقرى والنجوع</title>
+      <link>https://mohamedgemymedia.github.io/elkhbrnge/articles/zakat-warmth-campaign.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/elkhbrnge/articles/zakat-warmth-campaign.html</guid>
+      <description>بيت الزكاة والصدقات أطلق حملة «دفء وطمأنينة» لتوزيع ٢٠٠ ألف بطانية ولحاف وعبوة مواد غذائية على المستحقين في القرى والنجوع والمناطق النائية بجميع المحافظات.</description>
+      <category>أخبار مصر</category>
+      <pubDate>Fri, 25 Dec 2026 14:56:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>الناس — الخبرنجي</title>
+    <link>https://mohamedgemymedia.github.io/elkhbrnge/sections/people.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/elkhbrnge/feeds/people.xml" rel="self" type="application/rss+xml" />
+    <description>بروفايلات وشخصيات وأصحاب حكايات.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:54:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>تبرعات الشعب الإندونيسي توفر ١٠٠ ألف لتر مياه نظيفة للنازحين في غزة</title>
+      <link>https://mohamedgemymedia.github.io/elkhbrnge/articles/indonesia-water-gaza.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/elkhbrnge/articles/indonesia-water-gaza.html</guid>
+      <description>الهيئة الوطنية للزكاة في إندونيسيا أعلنت توفير ١٠٠ ألف لتر من المياه النظيفة لمواقع نزوح متعددة في قطاع غزة، بعد جمع تبرعات من الشعب الإندونيسي.</description>
+      <category>الناس</category>
+      <pubDate>Fri, 25 Dec 2026 14:54:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>

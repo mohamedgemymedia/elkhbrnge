@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>فن — الخبرنجي</title>
+    <link>https://mohamedgemymedia.github.io/elkhbrnge/sections/art.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/elkhbrnge/feeds/art.xml" rel="self" type="application/rss+xml" />
+    <description>حكايات الفن والنجوم والمهرجانات.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:48:56 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+
+  </channel>
+</rss>

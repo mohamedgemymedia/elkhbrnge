@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>حواديت — الخبرنجي</title>
+    <link>https://mohamedgemymedia.github.io/elkhbrnge/sections/stories.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/elkhbrnge/feeds/stories.xml" rel="self" type="application/rss+xml" />
+    <description>قصص إنسانية من الشارع المصري: ناس وحكاياتهم.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:50:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>قافلة «زاد العزة» ٣٣٩ من مصر لغزة.. أكثر من ٢٢٢٠ طن مساعدات</title>
+      <link>https://mohamedgemymedia.github.io/elkhbrnge/articles/zad-al-izza-339-gaza.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/elkhbrnge/articles/zad-al-izza-339-gaza.html</guid>
+      <description>الهلال الأحمر المصري أطلق القافلة رقم ٣٣٩ من رفح إلى غزة بأكثر من ٢٢٢٠ طنًا من المساعدات، منها ١٤٩٩ طنًا سلال غذائية ودقيق و٢٠٠ طن مستلزمات إغاثية وطبية.</description>
+      <category>حواديت</category>
+      <pubDate>Fri, 25 Dec 2026 14:50:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>محافظات — الخبرنجي</title>
+    <link>https://mohamedgemymedia.github.io/elkhbrnge/sections/provinces.html</link>
+    <atom:link href="https://mohamedgemymedia.github.io/elkhbrnge/feeds/provinces.xml" rel="self" type="application/rss+xml" />
+    <description>أخبار المحافظات والمدن من قلب الشارع.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Fri, 25 Dec 2026 14:52:00 +0200</lastBuildDate>
+    <generator>mansheet</generator>
+    <item>
+      <title>قافلة طبية مجانية بـ١٠ عيادات في قرية السيفا بطوخ</title>
+      <link>https://mohamedgemymedia.github.io/elkhbrnge/articles/qalyubia-medical-convoy.html</link>
+      <guid isPermaLink="true">https://mohamedgemymedia.github.io/elkhbrnge/articles/qalyubia-medical-convoy.html</guid>
+      <description>محافظ القليوبية تفقد القافلة الطبية المجانية التي تنظمها مديرية الشؤون الصحية بقرية السيفا التابعة لمركز ومدينة طوخ، وتضم ١٠ عيادات طبية.</description>
+      <category>محافظات</category>
+      <pubDate>Fri, 25 Dec 2026 14:52:00 +0200</pubDate>
+    </item>
+  </channel>
+</rss>
